@@ -6,6 +6,12 @@ An AI-powered Fitness Assistant designed to help users maintain a healthy lifest
 
 The Fitness Assistant is a web-based application developed using Python and Streamlit. It provides users with an interactive platform to explore fitness guidance, receive health-related suggestions, and stay motivated towards their fitness goals.
 
+## 📸 Application Preview
+
+### Fitness Assistant Dashboard
+
+![Fitness Assistant Dashboard](dashboard.png)
+
 ## ✨ Features
 
 - **Interactive Dashboard:** User-friendly interface to access fitness-related information.
