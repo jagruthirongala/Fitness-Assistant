@@ -12,6 +12,8 @@ The Fitness Assistant is a web-based application developed using Python and Stre
 
 ![Fitness Assistant Dashboard](dashboard.png)
 
+![Fitness AI Chat Assistant](chat%20assistant.png)
+
 ## ✨ Features
 
 - **Interactive Dashboard:** User-friendly interface to access fitness-related information.
